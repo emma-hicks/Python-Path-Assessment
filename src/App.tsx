@@ -308,8 +308,11 @@ export default function App() {
               recognised qualification or credential.
             </p>
           </div>
-          <div className="flex flex-wrap items-center justify-between gap-4 text-sm text-[#63706B]">
-            <span>Python Path Assessment · Created by Emma Hicks</span>
+          <div className="flex flex-wrap items-start justify-between gap-4 text-sm text-[#63706B]">
+            <div className="space-y-0.5">
+              <p>Python Path Assessment · Created by Emma Hicks</p>
+              <p>Built with Google AI Studio</p>
+            </div>
             <span>Client-Side Self-Study · Informal Completion Records Only</span>
           </div>
         </div>

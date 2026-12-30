@@ -438,9 +438,6 @@ export function CertificateCard({
             <h3 className="mt-0.5 font-display text-xl font-bold tracking-tight text-[#111816]">
               {getCertificateTitle(awardedLevel)}
             </h3>
-            <p className="mt-1 text-sm text-[#424E4A]">
-              Informal educational completion record only — not a formally recognised qualification or credential.
-            </p>
           </div>
         </div>
 
